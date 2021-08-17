@@ -27,7 +27,7 @@ There is the `config` you should transfer:
     config.passIdentity: Function (Game: Object, id: Number, identity: String)
     ```
 
-    `config.passIdenty` is a `Function` to pass identity message to player.
+    `config.passIdentity` is a `Function` to pass identity message to player.
 
     `Game` is the main `Object`.
 
@@ -51,7 +51,7 @@ There is the `config` you should transfer:
 
     The arguments is the same as `config.passIdentity`.
 
-    You should return a `Object` which means the player's action.
+    You should return an `Object` which means the player's action.
 
 6.  ```js
     config.getLight: Function (Game: Object)
@@ -71,6 +71,6 @@ config = {
     getDark: Function (Game: Object),
     act: async Function (Game: Object, id: Number, identity: String): Object,
     getLight: Function (Game: Object, Message: String)
-
 };
 ```
+
