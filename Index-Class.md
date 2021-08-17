@@ -9,23 +9,23 @@ var Game = lwcore(config);
 
 There is the `config` you should transfer: 
 
-1. ```js
-   config.people: Number
-   ```
+1.  ```js
+    config.people: Number
+    ```
 
     `config.people` is the number of people in game.
 
-2. ```js
-   config.identity: Array
-   ```
+2.  ```js
+    config.identity: Array
+    ```
 
     `confid.identity` is the array of identity.
 
     The elements in this array should be a object, contains two elements `type` and `num`, the type of this identity and the number of people.
 
-3. ```js
-   config.passIdentity: Function (Game: Object, id: Number, identity: String)
-   ```
+3.  ```js
+    config.passIdentity: Function (Game: Object, id: Number,   identity: String)
+    ```
 
     `config.passIdenty` is a `Function` to pass identity message to player.
 
@@ -35,15 +35,31 @@ There is the `config` you should transfer:
 
     `identity` is the identity `String` of the player.
 
-4. ```js
-   config.act: async Function (Game: Object, id: Number, identity: String): Object
-   ```
+4.  ```js
+    config.getDark: Function (Game: Object)
+    ```
 
-    `config.act` is a function to get player's action.
+    `config.getDark` is a function will be run while it's getting dark.
+
+    The arguments is the same as `config.passIdentity`.
+
+5.  ```js
+    config.act: async Function (Game: Object, id: Number, identity: String): Object
+    ```
+
+    `config.act` is a function to get player's action when it's in the evening.
 
     The arguments is the same as `config.passIdentity`.
 
     You should return a `Object` which means the player's action.
+
+6.  ```js
+    config.getDark: Function (Game: Object)
+    ```
+
+    `config.getDark` is a function will be run while it's getting dark.
+
+    The arguments is the same as `config.passIdentity`.
 
 The final object is: 
 
@@ -52,7 +68,9 @@ config = {
     people: Number,
     identity: Array,
     passIdentity: Function (Game: Object, id: Number, identity: String),
+    getDark: Function (Game: Object),
     act: async Function (Game: Object, id: Number, identity: String): Object,
-    
+    getLight: Function (Game: Object, Message: String)
+
 };
 ```
