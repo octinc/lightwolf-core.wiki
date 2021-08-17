@@ -54,10 +54,10 @@ There is the `config` you should transfer:
     You should return a `Object` which means the player's action.
 
 6.  ```js
-    config.getDark: Function (Game: Object)
+    config.getLight: Function (Game: Object)
     ```
 
-    `config.getDark` is a function will be run while it's getting dark.
+    `config.getLight` is a function will be run while it's getting light.
 
     The arguments is the same as `config.passIdentity`.
 
