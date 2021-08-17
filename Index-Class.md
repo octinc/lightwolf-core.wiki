@@ -24,7 +24,7 @@ There is the `config` you should transfer:
     The elements in this array should be a object, contains two elements `type` and `num`, the type of this identity and the number of people.
 
 3.  ```js
-    config.passIdentity: Function (Game: Object, id: Number,   identity: String)
+    config.passIdentity: Function (Game: Object, id: Number, identity: String)
     ```
 
     `config.passIdenty` is a `Function` to pass identity message to player.
