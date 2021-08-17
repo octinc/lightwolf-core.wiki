@@ -9,17 +9,23 @@ var Game = lwcore(config);
 
 There is the `config` you should transfer: 
 
-1. `config.people: Number`
+1. ```js
+   config.people: Number
+   ```
 
     `config.people` is the number of people in game.
 
-2. `config.identity: Array`
+2. ```js
+   config.identity: Array
+   ```
 
     `confid.identity` is the array of identity.
 
     The elements in this array should be a object, contains two elements `type` and `num`, the type of this identity and the number of people.
 
-3. `config.passIdentity: Function (Game, id, identity)`
+3. ```js
+   config.passIdentity: Function (Game, id, identity)
+   ```
 
     `config.passIdenty` is a function to pass identity message to player.
 
@@ -29,7 +35,9 @@ There is the `config` you should transfer:
 
     `identity` is the identity of the player.
 
-4. `config.act: Function (Game, id, identity): Object`
+4. ```js
+   config.act: Function (Game, id, identity): Object
+   ```
 
     `config.act` is a function to get player's action.
 
