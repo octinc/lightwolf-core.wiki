@@ -24,19 +24,19 @@ There is the `config` you should transfer:
     The elements in this array should be a object, contains two elements `type` and `num`, the type of this identity and the number of people.
 
 3. ```js
-   config.passIdentity: Function (Game, id, identity)
+   config.passIdentity: Function (Game: Object, id: Number, identity: String)
    ```
 
-    `config.passIdenty` is a function to pass identity message to player.
+    `config.passIdenty` is a `Function` to pass identity message to player.
 
-    `Game` is the main object.
+    `Game` is the main `Object`.
 
-    `id` is the id of player ( in the range of [0, config.people) ).
+    `id` is the id `Number` of player ( in the range of [0, config.people) ).
 
-    `identity` is the identity of the player.
+    `identity` is the identity `String` of the player.
 
 4. ```js
-   config.act: Function (Game, id, identity): Object
+   config.act: async Function (Game: Object, id: Number, identity: String): Object
    ```
 
     `config.act` is a function to get player's action.
@@ -51,8 +51,8 @@ The final object is:
 config = {
     people: Number,
     identity: Array,
-    passIdentity: Function (Game, id, identity),
-    act: await Function (Game, id, identity): Object,
+    passIdentity: Function (Game: Object, id: Number, identity: String),
+    act: async Function (Game: Object, id: Number, identity: String): Object,
     
 };
 ```
